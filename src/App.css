@@ -1,0 +1,245 @@
+.page-shell {
+  min-height: 100vh;
+  padding: 28px;
+  background:
+    radial-gradient(circle at top left, rgba(191, 219, 254, 0.25), transparent 24%),
+    radial-gradient(circle at top right, rgba(196, 181, 253, 0.2), transparent 24%),
+    linear-gradient(180deg, #f8fbff 0%, #f8fafc 48%, #f5f3ff 100%);
+}
+
+.hero-card,
+.panel,
+.viewer-card,
+.metric-card,
+.connection-card,
+.info-card,
+.error-banner {
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  box-shadow: 0 18px 44px rgba(15, 23, 42, 0.08);
+  backdrop-filter: blur(14px);
+}
+
+.hero-card,
+.layout-grid {
+  max-width: 1220px;
+  margin: 0 auto;
+}
+
+.hero-card {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 18px;
+}
+
+.hero-card,
+.panel,
+.viewer-card,
+.metric-card,
+.connection-card,
+.info-card,
+.error-banner {
+  border-radius: 28px;
+}
+
+.hero-card,
+.panel,
+.viewer-card,
+.info-card,
+.error-banner {
+  padding: 24px;
+}
+
+.eyebrow,
+.section-head span,
+.metric-card span {
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.eyebrow,
+.section-head span {
+  display: inline-flex;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(59, 130, 246, 0.1);
+  color: #2563eb;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.hero-card h1,
+.panel h2,
+.viewer-card span,
+.metric-card strong,
+.connection-card strong,
+.info-card h3 {
+  color: #0f172a;
+}
+
+.hero-card h1 {
+  margin: 16px 0 14px;
+  font-size: clamp(2.4rem, 4vw, 4.2rem);
+  line-height: 1.04;
+}
+
+.hero-card p,
+.viewer-card p,
+.panel p,
+.metric-card p,
+.connection-card small,
+.info-card li,
+.usage-row,
+.error-banner {
+  color: #475569;
+}
+
+.viewer-card {
+  display: grid;
+  gap: 12px;
+  align-content: start;
+}
+
+.viewer-card select,
+.connect-form select,
+.connect-form input {
+  width: 100%;
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  background: rgba(255, 255, 255, 0.95);
+  color: #0f172a;
+  border-radius: 18px;
+  padding: 14px 16px;
+  box-sizing: border-box;
+}
+
+.layout-grid {
+  margin-top: 18px;
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 18px;
+}
+
+.panel {
+  display: grid;
+  gap: 18px;
+}
+
+.connect-form {
+  display: grid;
+  gap: 14px;
+}
+
+.connect-form label {
+  display: grid;
+  gap: 8px;
+}
+
+.primary-button {
+  border: 0;
+  border-radius: 18px;
+  padding: 14px 18px;
+  background: linear-gradient(135deg, #60a5fa, #8b5cf6 55%, #a855f7);
+  color: white;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.info-card ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.loading-state {
+  padding: 40px 0;
+  text-align: center;
+  color: #475569;
+}
+
+.card-grid,
+.connection-list {
+  display: grid;
+  gap: 12px;
+}
+
+.card-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.metric-card,
+.connection-card {
+  padding: 16px;
+}
+
+.metric-card strong {
+  display: block;
+  margin: 10px 0 8px;
+  font-size: 1.9rem;
+}
+
+.section-block {
+  display: grid;
+  gap: 14px;
+}
+
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+}
+
+.section-head h2 {
+  margin: 0;
+}
+
+.connection-list {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.connection-card {
+  display: grid;
+  gap: 8px;
+}
+
+.usage-table {
+  display: grid;
+  gap: 8px;
+}
+
+.usage-row {
+  display: grid;
+  grid-template-columns: 1.2fr 1.3fr 0.8fr 0.9fr 0.8fr;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: 16px;
+  background: rgba(248, 250, 252, 0.88);
+}
+
+.usage-head {
+  font-weight: 700;
+  color: #0f172a;
+  background: rgba(226, 232, 240, 0.72);
+}
+
+.error-banner {
+  color: #b91c1c;
+}
+
+@media (max-width: 1024px) {
+  .page-shell {
+    padding: 16px;
+  }
+
+  .hero-card,
+  .layout-grid,
+  .card-grid,
+  .connection-list,
+  .usage-row {
+    grid-template-columns: 1fr;
+  }
+
+  .section-head {
+    flex-direction: column;
+    align-items: start;
+  }
+}
